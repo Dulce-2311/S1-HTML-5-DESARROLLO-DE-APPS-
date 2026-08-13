@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- b) Codificación global en UTF-8 (soporta español, japonés, etc.) -->
+<html lang="es">
+<head>
+    <!-- b) Mantenemos UTF-8 para garantizar que los caracteres japoneses se lean bien -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- a) Elemento <title>: Se muestra en la pestaña del navegador y al guardar en marcadores -->
+    <title>&lt;title&gt; element</title>
+
+    <!-- c) Uso de la descripción para motores de búsqueda (SEO) -->
+    <meta name="description" content="Página de ejemplo para el laboratorio de Metadata con etiquetas Meta, Open Graph y Twitter Cards.">
+
+    <!-- d) EL USO DE OPEN GRAPH (Para previsualizaciones en redes como Facebook o WhatsApp) -->
+    <meta property="og:title" content="Mi Primera Página con Metadata">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/ffb7b2/ffffff?text=Metadata+Pastel">
+    <meta property="og:url" content="https://misitioejemplo.com">
+
+    <!-- e) EL USO DE TWITTER CARDS (Para previsualizaciones en Twitter / X) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mi Primera Página con Metadata">
+    <meta name="twitter:description" content="Ejemplo práctico de laboratorio probando metadatos HTML5.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630/aec6cf/ffffff?text=Twitter+Card">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf5ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Tarjeta en ROSADO BEBÉ */
+        .card {
+            background-color: #ffe4e8;
+            border: 2px solid #ffb7b2;
+            border-radius: 16px;
+            padding: 25px;
+            max-width: 500px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #333;
+            margin-top: 0;
+        }
+
+        /* Cuadro de código en CELESTE BEBÉ */
+        .code-box {
+            background-color: #f0f8ff;
+            border: 2px solid #aec6cf;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 1.05em;
+        }
+
+        /* Resaltado en AMARILLO BEBÉ */
+        .highlight {
+            background-color: #fff5ba;
+            padding: 10px;
+            border-radius: 8px;
+            border-left: 4px solid #ffd166;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- a) Título h1 como solicita la guía -->
+        <h1>&lt;h1&gt; element</h1>
+
+        <!-- b) Prueba del texto en japonés -->
+        <p class="code-box">Ejemplo en japonés: ご飯が熱い。</p>
+
+        <div class="highlight">
+            <p><strong>Explicación de la práctica:</strong></p>
+            <ul>
+                <li><strong>&lt;title&gt;:</strong> Modifica el nombre de la pestaña.</li>
+                <li><strong>UTF-8:</strong> Permite que los caracteres japoneses <code>ご飯が熱い</code> se vean perfectamente sin romperse.</li>
+                <li><strong>Open Graph y Twitter:</strong> Definen cómo se compartirá esta página en redes sociales.</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

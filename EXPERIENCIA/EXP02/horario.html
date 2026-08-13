@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Horario en Tonos Pastel</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #6c5ce7;
+        }
+
+        table {
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+        }
+
+        /* AMARILLO BEBÉ para el encabezado principal */
+        th {
+            background-color: #fff5ba;
+            color: #4a4a4a;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>School timetable</h1>
+
+    <table>
+        <!-- Uso de colgroup para definir colores pasteles en las columnas (Pasos 3 a 9 de la guía) -->
+        <colgroup>
+            <!-- 1ª y 2ª columna sin estilo especial -->
+            <col>
+            <col>
+            <!-- 3ª Columna (Martes): CELESTE BEBÉ -->
+            <col style="background-color: #c5e3f6;">
+            <!-- 4ª Columna (Miércoles): Ancho de 42px -->
+            <col style="width: 42px;">
+            <!-- 5ª Columna (Jueves): CELESTE BEBÉ -->
+            <col style="background-color: #c5e3f6;">
+            <!-- 6ª Columna (Viernes): ROSADO BEBÉ con Borde de contraste -->
+            <col style="background-color: #ffb7b2; border: 4px solid #ff7b89;">
+            <!-- 7ª y 8ª Columna (Sábado y Domingo): Sin fondo pero con ancho fijado -->
+            <col style="width: 42px;">
+            <col style="width: 42px;">
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th></th>
+                <th>Mon</th>
+                <th>Tues</th>
+                <th>Wed</th>
+                <th>Thurs</th>
+                <th>Fri</th>
+                <th>Sat</th>
+                <th>Sun</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1st period</th>
+                <td>English</td>
+                <td></td>
+                <td></td>
+                <td>German</td>
+                <td>Dutch</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>2nd period</th>
+                <td>English</td>
+                <td>English</td>
+                <td></td>
+                <td>German</td>
+                <td>Dutch</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>3rd period</th>
+                <td></td>
+                <td>German</td>
+                <td></td>
+                <td>German</td>
+                <td>Dutch</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>4th period</th>
+                <td></td>
+                <td>English</td>
+                <td></td>
+                <td>English</td>
+                <td>Dutch</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

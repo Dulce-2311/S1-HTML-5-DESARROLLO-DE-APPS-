@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO y Metadata para Motores de Búsqueda -->
+    <title>Portafolio Profesional | Dulce María Correa Abanto</title>
+    <meta name="description" content="Portafolio profesional de Dulce María Correa Abanto, estudiante de Ingeniería de Sistemas especializada en desarrollo web, bases de datos y redes.">
+    <meta name="keywords" content="Ingeniería de Sistemas, Portafolio, Java, SQL, Desarrollo Web, HTML5, CSS3">
+    <meta name="author" content="Dulce María Correa Abanto">
+
+    <!-- Open Graph para Redes Sociales -->
+    <meta property="og:title" content="Portafolio Profesional | Dulce María Correa Abanto">
+    <meta property="og:description" content="Explora mis proyectos, habilidades y experiencia en Ingeniería de Sistemas.">
+    <meta property="og:type" content="website">
+
+    <style>
+        /* Estilos Globales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf5ff;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        /* Enlaces de accesibilidad para lectores de pantalla */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        /* HEADER y NAV */
+        header {
+            background-color: #ffe4e8; /* Rosado bebé */
+            border-bottom: 3px solid #ffb7b2;
+            padding: 1.5rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            color: #333;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4a4a4a;
+            font-weight: bold;
+            padding: 6px 14px;
+            border-radius: 15px;
+            background-color: #fff5ba; /* Amarillo bebé */
+            border: 1px solid #ffb7b2;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover, nav a:focus {
+            background-color: #c5e3f6; /* Celeste bebé */
+            border-color: #aec6cf;
+            outline: 2px solid #aec6cf;
+        }
+
+        /* CONTENEDOR PRINCIPAL <main> */
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* SECCIONES <section> */
+        section {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 30px;
+            border: 1px solid #f0e6ff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        section h2 {
+            color: #6c5ce7;
+            border-bottom: 2px solid #fff5ba;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* TARJETAS DE ARTÍCULOS <article> */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        article {
+            background-color: #f0f8ff; /* Celeste bebé */
+            border: 2px solid #aec6cf;
+            border-radius: 12px;
+            padding: 18px;
+            transition: transform 0.2s ease;
+        }
+
+        article:hover {
+            transform: translateY(-4px);
+        }
+
+        article h3 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        /* LISTA DE HABILIDADES */
+        .skills-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills-list li {
+            background-color: #fff5ba; /* Amarillo bebé */
+            border: 1px solid #ffd166;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #ffe4e8;
+            border-top: 3px solid #ffb7b2;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #6c5ce7;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER (Encabezado con datos principales y navegación) -->
+    <header>
+        <h1>Dulce María Correa Abanto</h1>
+        <p>Estudiante de Ingeniería de Sistemas | Desarrollo Web & Databases</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. MAIN (Contenido principal de la página) -->
+    <main>
+
+        <!-- SECCIÓN 1: SOBRE MÍ -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>
+                Apasionada por la ingeniería de software, el diseño de bases de datos relacionales y la gestión de redes. Me enfoco en crear soluciones eficientes, accesibles y estéticamente limpias.
+            </p>
+        </section>
+
+        <!-- SECCIÓN 2: HABILIDADES -->
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul class="skills-list">
+                <li>HTML5 Semántico</li>
+                <li>CSS3 & Layouts</li>
+                <li>Java & Algoritmos</li>
+                <li>SQL & PostgreSQL</li>
+                <li>Cisco Networking (CCNA)</li>
+                <li>Modelado UML / PlantUML</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 3: PROYECTOS DESTACADOS -->
+        <section id="proyectos">
+            <h2>Proyectos Destacados</h2>
+            <div class="grid-container">
+                <article>
+                    <h3>Sistema de Gestión Logística</h3>
+                    <p>Módulo de gestión de zonas y ordenamiento optimizado para seguimiento de entregas en tiempo real.</p>
+                </article>
+                <article>
+                    <h3>Base de Datos de Control Académico</h3>
+                    <p>Diseño e implementación del esquema relacional en PostgreSQL para control de asistencia y laboratorios.</p>
+                </article>
+                <article>
+                    <h3>Diseño de Red Empresarial</h3>
+                    <p>Simulación y configuración de VLANs, EtherChannel y protocolos STP en Cisco Packet Tracer.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: EXPERIENCIA Y EDUCACIÓN -->
+        <section id="experiencia">
+            <h2>Experiencia & Formación</h2>
+            <article style="background-color: #ffe4e8; border-color: #ffb7b2; margin-bottom: 15px;">
+                <h3>Ingeniería de Sistemas</h3>
+                <p><strong>Universidad Católica de Santa María (UCSM)</strong></p>
+                <p>Formación enfocada en desarrollo de software, modelado de procesos y arquitectura de datos.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- 3. FOOTER (Pie de página) -->
+    <footer>
+        <p>&copy; 2026 Dulce María Correa Abanto. Todos los derechos reservados.</p>
+        <p>Contacto: <a href="mailto:correo@ejemplo.com">dulce.correa@ucsm.edu.pe</a></p>
+    </footer>
+
+</body>
+</html>

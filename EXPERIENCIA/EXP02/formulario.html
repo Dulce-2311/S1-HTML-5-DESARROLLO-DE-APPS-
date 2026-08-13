@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Pastel</title>
+    <style>
+        /* Estilos CSS adaptados con paleta Pastel */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf5ff; /* Fondo suave */
+            padding: 20px;
+        }
+
+        form {
+            /* Centrar y darle estructura al formulario */
+            margin: 0 auto;
+            width: 400px;
+            padding: 1.5em;
+            
+            /* ROSADO BEBÉ en el contenedor del formulario */
+            background-color: #ffe4e8; 
+            border: 2px solid #ffb7b2;
+            border-radius: 1em;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        form li + li {
+            margin-top: 1em;
+        }
+
+        label {
+            /* Tamaño y alineación uniforme de etiquetas */
+            display: inline-block;
+            width: 90px;
+            text-align: right;
+            color: #555;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            font: 1em sans-serif;
+            width: 280px;
+            box-sizing: border-box;
+            
+            /* CELESTE BEBÉ en los bordes y fondo de los campos */
+            background-color: #f0f8ff;
+            border: 2px solid #aec6cf;
+            border-radius: 8px;
+            padding: 8px;
+            outline: none;
+        }
+
+        /* AMARILLO BEBÉ cuando seleccionas el campo (focus) */
+        input:focus, textarea:focus {
+            background-color: #ffffd1;
+            border-color: #ffd166;
+        }
+
+        textarea {
+            vertical-align: top;
+            height: 5em;
+        }
+
+        .button {
+            padding-left: 90px;
+        }
+
+        /* AMARILLO BEBÉ Y ROSADO BEBÉ para el Botón */
+        button {
+            margin-left: .5em;
+            background-color: #fff5ba;
+            border: 2px solid #ffb7b2;
+            color: #4a4a4a;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ffb7b2;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Estructura HTML del Formulario (Secciones b, c, d de la guía) -->
+    <form action="horario.html" method="get">
+        <ul>
+            <li>
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="user_name" value="Ingresa tu nombre">
+            </li>
+            <li>
+                <label for="mail">Correo:</label>
+                <input type="email" id="mail" name="user_email" value="correo@ejemplo.com">
+            </li>
+            <li>
+                <label for="msg">Mensaje:</label>
+                <textarea id="msg" name="user_message">Escribe tu mensaje aquí...</textarea>
+            </li>
+            <li class="button">
+                <button type="submit">Enviar mensaje</button>
+            </li>
+        </ul>
+    </form>
+
+</body>
+</html>
